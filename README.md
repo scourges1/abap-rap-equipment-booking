@@ -33,7 +33,7 @@ An IT department lends equipment to employees. Each booking records:
 ## Roadmap
 
 - [x] Database table with UUID key and admin fields
-- [ ] Demo data generator
+- [x] Demo data generator
 - [ ] CDS root view entity and projection
 - [ ] UI annotations (metadata extension)
 - [ ] Managed behavior definition and OData V4 service
