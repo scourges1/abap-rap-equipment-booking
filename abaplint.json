@@ -1,0 +1,29 @@
+{
+  "global": {
+    "files": "/src/**/*.*"
+  },
+  "dependencies": [
+    {
+      "url": "https://github.com/abaplint/deps",
+      "folder": "/deps",
+      "files": "/src/**/*.*"
+    }
+  ],
+  "syntax": {
+    "version": "Cloud",
+    "errorNamespace": "^(Z|Y|LCL_|TY_|LIF_|LTC_)"
+  },
+  "rules": {
+    "parser_error": true,
+    "check_syntax": true,
+    "unknown_types": true,
+    "cds_parser_error": true,
+    "cds_legacy_view": true,
+    "xml_consistency": true,
+    "check_ddic": true,
+    "cds_comment_style": true,
+    "line_length": { "length": 140 },
+    "method_length": { "statements": 100 },
+    "keep_single_parameter_on_one_line": false
+  }
+}
