@@ -40,8 +40,10 @@ annotate entity ZHK_C_Booking with
   @UI.identification: [ { position: 60, label: 'To' } ]
   DateTo;
 
-  @UI.lineItem: [ { position: 70, label: 'Status' } ]
-  @UI.identification: [ { position: 70, label: 'Status' } ]
+  @UI.lineItem: [ { position: 70, label: 'Status' },
+                  { type: #FOR_ACTION, dataAction: 'returnEquipment', label: 'Return' } ]
+  @UI.identification: [ { position: 70, label: 'Status' },
+                        { type: #FOR_ACTION, dataAction: 'returnEquipment', label: 'Return' } ]
   @UI.selectionField: [ { position: 40 } ]
   Status;
 

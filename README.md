@@ -38,7 +38,7 @@ An IT department lends equipment to employees. Each booking records:
 - [x] UI annotations (metadata extension)
 - [x] Managed behavior definition and OData V4 service
 - [x] Validation (date range) and determination (initial status, booking number)
-- [ ] Action `returnEquipment`
+- [x] Action `returnEquipment`
 - [ ] ABAP Unit tests using EML
 - [ ] Screenshots
 

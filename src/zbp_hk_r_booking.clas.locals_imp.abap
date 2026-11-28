@@ -8,6 +8,9 @@ CLASS lhc_booking DEFINITION INHERITING FROM cl_abap_behavior_handler.
 
     METHODS validatedates FOR VALIDATE ON SAVE
       IMPORTING keys FOR Booking~validateDates.
+
+    METHODS returnequipment FOR MODIFY
+      IMPORTING keys FOR ACTION Booking~returnEquipment RESULT result.
 ENDCLASS.
 
 
@@ -71,6 +74,24 @@ CLASS lhc_booking IMPLEMENTATION.
                         %element-DateTo = if_abap_behv=>mk-on ) TO reported-booking.
       ENDIF.
     ENDLOOP.
+  ENDMETHOD.
+
+  METHOD returnequipment.
+    " Set the status of the selected bookings to Returned
+    MODIFY ENTITIES OF zhk_r_booking IN LOCAL MODE
+      ENTITY Booking
+        UPDATE FIELDS ( Status )
+        WITH VALUE #( FOR key IN keys ( %tky   = key-%tky
+                                        Status = 'R' ) ).
+
+    " Read the changed bookings and return them to the UI
+    READ ENTITIES OF zhk_r_booking IN LOCAL MODE
+      ENTITY Booking
+        ALL FIELDS WITH CORRESPONDING #( keys )
+      RESULT DATA(bookings).
+
+    result = VALUE #( FOR booking IN bookings ( %tky   = booking-%tky
+                                                %param = booking ) ).
   ENDMETHOD.
 
 ENDCLASS.

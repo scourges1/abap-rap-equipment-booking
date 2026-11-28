@@ -14,6 +14,8 @@ etag master LocalLastChangedAt
   determination setInitialValues on modify { create; }
   validation validateDates on save { create; field DateFrom, DateTo; }
 
+  action returnEquipment result [1] $self;
+
   field ( numbering : managed, readonly ) BookingUUID;
   field ( readonly ) BookingID, Status, CreatedBy, CreatedAt, LastChangedBy, LocalLastChangedAt, LastChangedAt;
 
