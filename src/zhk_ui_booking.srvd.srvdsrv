@@ -1,0 +1,4 @@
+@EndUserText.label: 'Equipment booking UI service'
+define service ZHK_UI_BOOKING {
+  expose ZHK_C_Booking as Booking;
+}

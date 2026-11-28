@@ -1,0 +1,33 @@
+managed implementation in class zbp_hk_r_booking unique;
+strict ( 2 );
+
+define behavior for ZHK_R_Booking alias Booking
+persistent table zhk_booking
+lock master
+authorization master ( global )
+etag master LocalLastChangedAt
+{
+  create;
+  update;
+  delete;
+
+  field ( numbering : managed, readonly ) BookingUUID;
+  field ( readonly ) BookingID, Status, CreatedBy, CreatedAt, LastChangedBy, LocalLastChangedAt, LastChangedAt;
+
+  mapping for zhk_booking
+  {
+    BookingUUID        = booking_uuid;
+    BookingID          = booking_id;
+    EquipmentName      = equipment_name;
+    EquipmentType      = equipment_type;
+    EmployeeName       = employee_name;
+    DateFrom           = date_from;
+    DateTo             = date_to;
+    Status             = status;
+    CreatedBy          = created_by;
+    CreatedAt          = created_at;
+    LastChangedBy      = last_changed_by;
+    LocalLastChangedAt = local_last_changed_at;
+    LastChangedAt      = last_changed_at;
+  }
+}

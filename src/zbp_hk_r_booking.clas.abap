@@ -1,0 +1,10 @@
+CLASS zbp_hk_r_booking DEFINITION
+  PUBLIC
+  ABSTRACT
+  FINAL
+  FOR BEHAVIOR OF zhk_r_booking.
+ENDCLASS.
+
+
+CLASS zbp_hk_r_booking IMPLEMENTATION.
+ENDCLASS.
