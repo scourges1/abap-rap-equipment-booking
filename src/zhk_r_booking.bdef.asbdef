@@ -11,6 +11,9 @@ etag master LocalLastChangedAt
   update;
   delete;
 
+  determination setInitialValues on modify { create; }
+  validation validateDates on save { create; field DateFrom, DateTo; }
+
   field ( numbering : managed, readonly ) BookingUUID;
   field ( readonly ) BookingID, Status, CreatedBy, CreatedAt, LastChangedBy, LocalLastChangedAt, LastChangedAt;
 

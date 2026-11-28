@@ -37,7 +37,7 @@ An IT department lends equipment to employees. Each booking records:
 - [x] CDS root view entity and projection
 - [x] UI annotations (metadata extension)
 - [x] Managed behavior definition and OData V4 service
-- [ ] Validation (date range) and determination (initial status, booking number)
+- [x] Validation (date range) and determination (initial status, booking number)
 - [ ] Action `returnEquipment`
 - [ ] ABAP Unit tests using EML
 - [ ] Screenshots
