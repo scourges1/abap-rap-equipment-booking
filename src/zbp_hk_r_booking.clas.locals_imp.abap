@@ -21,7 +21,7 @@ CLASS lhc_booking IMPLEMENTATION.
   ENDMETHOD.
 
   METHOD setinitialvalues.
-    DATA updates TYPE TABLE FOR UPDATE zhk_r_booking\Booking.
+    DATA updates TYPE TABLE FOR UPDATE zhk_r_booking.
     DATA max_id TYPE zhk_booking-booking_id.
 
     " Read the new bookings
