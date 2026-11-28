@@ -1,0 +1,62 @@
+@Metadata.layer: #CORE
+@UI.headerInfo: { typeName: 'Booking',
+                  typeNamePlural: 'Bookings',
+                  title: { type: #STANDARD, value: 'EquipmentName' },
+                  description: { type: #STANDARD, value: 'EmployeeName' } }
+annotate entity ZHK_C_Booking with
+{
+  @UI.facet: [ { id: 'Booking',
+                 purpose: #STANDARD,
+                 type: #IDENTIFICATION_REFERENCE,
+                 label: 'Booking',
+                 position: 10 } ]
+  @UI.hidden: true
+  BookingUUID;
+
+  @UI.lineItem: [ { position: 10, label: 'Booking' } ]
+  @UI.identification: [ { position: 10, label: 'Booking' } ]
+  @UI.selectionField: [ { position: 10 } ]
+  BookingID;
+
+  @UI.lineItem: [ { position: 20, label: 'Equipment' } ]
+  @UI.identification: [ { position: 20, label: 'Equipment' } ]
+  EquipmentName;
+
+  @UI.lineItem: [ { position: 30, label: 'Type' } ]
+  @UI.identification: [ { position: 30, label: 'Type' } ]
+  @UI.selectionField: [ { position: 20 } ]
+  EquipmentType;
+
+  @UI.lineItem: [ { position: 40, label: 'Employee' } ]
+  @UI.identification: [ { position: 40, label: 'Employee' } ]
+  @UI.selectionField: [ { position: 30 } ]
+  EmployeeName;
+
+  @UI.lineItem: [ { position: 50, label: 'From' } ]
+  @UI.identification: [ { position: 50, label: 'From' } ]
+  DateFrom;
+
+  @UI.lineItem: [ { position: 60, label: 'To' } ]
+  @UI.identification: [ { position: 60, label: 'To' } ]
+  DateTo;
+
+  @UI.lineItem: [ { position: 70, label: 'Status' } ]
+  @UI.identification: [ { position: 70, label: 'Status' } ]
+  @UI.selectionField: [ { position: 40 } ]
+  Status;
+
+  @UI.hidden: true
+  CreatedBy;
+
+  @UI.hidden: true
+  CreatedAt;
+
+  @UI.hidden: true
+  LastChangedBy;
+
+  @UI.hidden: true
+  LocalLastChangedAt;
+
+  @UI.hidden: true
+  LastChangedAt;
+}
